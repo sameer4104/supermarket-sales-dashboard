@@ -42,7 +42,7 @@ To analyze supermarket sales data and answer questions like:
 ## 📁 Dataset
 
 Full dataset: [https://www.kaggle.com/datasets/datascikhan/supermarket]
-Data file: `https://drive.google.com/file/d/1cMT5-NfDot7_H112kduFQlW5tCuWgWSb/view?usp=sharing`
+Data file: [https://drive.google.com/file/d/1cMT5-NfDot7_H112kduFQlW5tCuWgWSb/view?usp=sharing]
 
 ## 📂 Files
 
