@@ -41,12 +41,12 @@ To analyze supermarket sales data and answer questions like:
 
 ## 📁 Dataset
 
-Supermarket sales dataset (120K rows, 2023-2024) from Kaggle: [add link here]
+Full dataset: [https://www.kaggle.com/datasets/datascikhan/supermarket]
+Data file: `https://drive.google.com/file/d/1cMT5-NfDot7_H112kduFQlW5tCuWgWSb/view?usp=sharing`
 
 ## 📂 Files
 
 - `Supermarket_sales_dashboard.pbix` : Power BI file (download to open in Power BI Desktop)
-- `dashboard.png` : Dashboard screenshot
 
 ## 🎛️ How to Use
 
