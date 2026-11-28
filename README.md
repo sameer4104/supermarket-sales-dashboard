@@ -4,8 +4,8 @@ An interactive Power BI dashboard built on a supermarket dataset of 120,000 tran
 
 ## 📸 Dashboard Preview
 
-![Dashboard](![Uploading Screenshot 2026-11-28 115642.png…]()
-)
+<img width="1478" height="798" alt="Screenshot 2026-11-28 115642" src="https://github.com/user-attachments/assets/584f01a3-a4ae-48fa-a0bc-54de6ab16e99" />
+
 
 ## 🎯 Objective
 
